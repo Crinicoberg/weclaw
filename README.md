@@ -430,3 +430,22 @@ go build -o weclaw .
 ## License
 
 [MIT](LICENSE)
+
+
+## Data Privacy
+
+weclaw is designed with privacy-by-default principles.
+
+### What we store
+- Account credentials (bcrypt hashed — never plaintext)
+- Activity logs (IP + timestamp)
+- User preferences (your config, nothing sensitive)
+
+### Right to be Forgotten
+DELETE `/api/user` — completely removes all your data within 72 hours.
+
+### Right to Portability
+GET `/api/user/export` — download everything we have about you as JSON.
+
+### Cookies
+We only use strictly-necessary cookies (session). No tracking cookies.
