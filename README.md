@@ -449,3 +449,19 @@ GET `/api/user/export` — download everything we have about you as JSON.
 
 ### Cookies
 We only use strictly-necessary cookies (session). No tracking cookies.
+
+
+## License
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+weclaw is licensed under the **MIT License**. See [LICENSE](LICENSE) for the full text.
+
+### What this means
+- ✅ Commercial use — build it into your product
+- ✅ Modification — change the source code
+- ✅ Distribution — share with others
+- ✅ Private use — no need to publish
+- ❌ Liability — software is provided "as is"
+
+Attribution appreciated but not required.
